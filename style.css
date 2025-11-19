@@ -1,0 +1,506 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+ body{
+  background-image: url(assets/l.png);
+  background-size: cover;
+  background-position: center center; /* Centers the image */
+  height: 100vh; /* Ensures the body takes up the full viewport height */
+  margin: 0;
+  
+} 
+
+/* DESKTOP NAV */
+
+nav, .nav-links {
+  display: flex;
+  
+}
+
+nav {
+  background-color: transparent;
+  justify-content: space-around;
+  align-items: center;
+  height: 17vh;
+  min-width: 100%;
+  
+}
+
+.nav-links {
+  gap: 2rem;
+  list-style: none;
+  font-size: 2rem;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  text-decoration-color: white;
+}
+
+a:hover {
+  color: rgba(237, 166, 25, 0.983);
+  text-decoration: underline;
+  text-underline-offset: 1rem;
+  text-decoration-color:rgba(237, 166, 25, 0.983);
+}
+
+.logo{
+  color: white;
+font-size: x-large;
+}
+
+.logo:hover {
+  cursor: default;
+}
+
+
+/* HAMBURGER MENU */
+
+#hamburger-nav {
+  display: none;
+}
+
+.hamburger-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.hamburger-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 24px;
+  width: 30px;
+  cursor: pointer;
+}
+
+.hamburger-icon span {
+  width: 100%;
+  height: 2px;
+  background-color: rgb(240, 237, 237);
+  transition: all 0.3 ease-in-out;
+}
+
+.menu-links {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: white;
+  width: fit-content;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3 ease-in-out;
+}
+
+.menu-links a {
+  display: block;
+  padding: 10px;
+  text-align: center;
+  font-size: 1.5rem;
+  color: black;
+  text-decoration: none;
+  transition: all 0.3 ease-in-out;
+}
+
+.menu-links li {
+  list-style: none;
+}
+
+.menu-links.open {
+  max-height: 300px;
+}
+
+.hamburger-icon.open span:first-child {
+  transform: rotate(45deg) translate(10px, 5px);
+}
+
+.hamburger-icon.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-icon.open span:last-child {
+  transform: rotate(-45deg) translate(10px, -5px);
+}
+
+.hamburger-icon span:first-child {
+  transform: none;
+}
+
+.hamburger-icon span:first-child {
+  opacity: 1;
+}
+
+.hamburger-icon span:first-child {
+  transform: none;
+}
+
+
+/* PROFILE SECTION */
+
+#profile {
+ min-height: 83vh;
+ display: flex;
+ padding-left: 8rem;
+ padding-top: 4rem;
+ }
+
+.section__text {
+  color: white;
+  text-align: left;
+}
+
+.title {
+  font-size: 5rem;
+}
+
+.section__text p {
+  text-shadow: 1px 1px 1px white;
+  font-size: 1.9rem;
+  padding-top: 1rem;
+  color: rgb(237, 166, 25);
+    
+}
+
+
+/* BUTTONS */
+
+.btn-container {
+  display: flex;
+  justify-content: left;
+  padding-top: 2rem;
+}
+
+.btn {
+  font-size: 1.5rem;
+  transition: all 300ms ease;
+  padding: 1rem;
+  width: 14rem;
+  border-radius: 2rem;
+}
+
+.btn-color-1{
+  border: rgb(53, 53, 53) 0.1rem solid;
+   background: rgba(237, 166, 25, 0.901);
+  color: white;
+}
+
+.btn-color-1:hover {
+  cursor: pointer;
+   background: rgb(0, 0, 0);
+}
+
+/* ABOUT SECTION */
+ 
+#about{
+  background-image: none;
+  position: relative;
+  background-color: rgb(248, 243, 233);
+  background-size: cover;
+  background-position: center center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents image repetition */
+  background-attachment: fixed; /* Keeps the background fixed during scrolling */
+  min-height: 100vh; /* Ensures the body takes up the full viewport height */
+  margin: 0;
+  
+}
+
+#about .title{
+  font-size: 4rem;
+  text-align: center;
+  padding-top: 1rem;
+}
+
+.section-container {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding-top: 2rem;
+}
+
+.about-pic {
+  height: 500px;
+  width: 550px;
+}
+
+.text-container{
+  max-width: 500px;
+}
+
+.text-container h1{
+  color: rgb(237, 166, 25);
+  text-shadow: 2px 2px 2px black;
+  font-size: 2rem;
+}
+
+.text-container p{
+  text-align: left;
+  font-size: 1.3rem;
+}
+
+
+.stats {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 40px;
+}
+
+.stats h3 {
+  font-size: 2rem;
+  color: #d28a00; /* accent gold tone */
+  text-shadow: 1px 1px 1px black;
+  margin-bottom: 5px;
+}
+
+.stats p {
+  color: #555;
+  font-weight: 500;
+}
+
+
+/* service section */
+#services-section {
+  text-align: center;
+  padding: 70px 20px;
+  background-color: #fffaf5; /* light cream background similar to your image */
+  background-size: cover;
+  min-height: 100vh; /* Ensures the body takes up the full viewport height */
+  margin: 0;
+}
+
+.section-title {
+  font-size: 4rem;
+  color: #1b1b1b;
+  font-weight: 600;
+}
+
+.section-subtitle {
+  color: #f69d02;
+  text-shadow: 1px 1px 1px black;
+  font-size: 2.5rem;
+  padding-top: 1rem;
+}
+
+/* ===== Grid Layout ===== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1400px;
+  padding-top: 5rem;
+  padding-left: 3rem;
+}
+
+/* ===== Service Cards ===== */
+.service-card {
+  background-color: #d5dadd;
+  border-radius: 12px;
+  padding: 30px 50px;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+/* ===== Icon Styles ===== */
+.icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+   padding-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon img {
+ 
+  width: 90px;
+  height: 90px;
+   border-radius: 20%;
+  object-fit: contain;
+}
+
+/* ===== Text Styles ===== */
+.service-card h3 {
+  font-size: 1.3rem;
+  color: #1b1b1b;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+.service-card p {
+  font-size: 1rem;
+  color: #68686c;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+
+
+/* PROJECT SECTION */
+
+#projects-section {
+  background-image: url(assets/wppp.png); /* Dark blue background */
+    /* background-image: linear-gradient(to top, rgb(30, 34, 51), #0f3054 ); */
+
+  background-size: cover;
+  margin: 0%;
+  min-height: 100vh;
+  color: #0a0937; /* Light beige text */
+  text-align: center;
+ padding: 40px 0;
+  font-family: 'Georgia', serif;
+}
+
+#projects-section h2 {
+  padding-bottom: 40px;
+  font-size: 3.5rem;
+  font-weight: 600;
+}
+
+.projects-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.project {
+  text-align: center;
+  max-width: 400px;
+}
+
+.project img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.project img:hover {
+  transform: scale(1.05);
+}
+
+.project p {
+  margin-top: 15px;
+  font-size: 1.5rem;
+  color: #160647;
+}
+
+
+/* CONTACT SECTION */
+#contact-section {
+  
+  font-family: "Poppins", serif;
+  background-color: #f8f2e7;
+  background-size: cover;
+ min-height: 75vh;
+  text-align: center;
+   margin: 0;
+   padding-bottom: 30px;
+   
+}
+
+#contact-section h2 {
+  font-size: 4rem;
+  padding-top: 20px;
+  margin-bottom: 10px;
+}
+
+#contact-section h3 {
+   color:  #4f3d1f7b;
+   font-weight: lighter;
+ /* text-shadow: 1.5px 1.5px 3px rgb(21, 49, 88); */
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 700px;
+  margin: 0 auto;
+  gap: 40px 80px;
+  text-align: center;
+  
+ 
+}
+
+.contact-grid h4 {
+  padding-bottom: 10px;
+  font-size: 1.5rem;
+ 
+}
+
+.contact-grid p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.contact-grid a {
+  color: #0e2a47;
+  text-decoration: none;
+  border-bottom: 1px solid #c77a2b;
+}
+
+.contact-grid a:hover {
+  color: #c77a2b;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #0e2a47;
+  color: #ffffff;
+  padding: 20px 20px 20px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-left h3 {
+  font-size: 2.1rem;
+  margin-bottom: 8px;
+}
+
+.footer-left p {
+  color: #d9dbe1;
+  font-size: 1rem;
+}
+
+.footer-links a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 1.5rem;
+}
+
+.footer-links a:hover {
+  color: #c77a2b;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 20px;
+  padding-top: 25px;
+  font-size: 1.2rem;
+  color: #bfc8d6;
+}
+
+
